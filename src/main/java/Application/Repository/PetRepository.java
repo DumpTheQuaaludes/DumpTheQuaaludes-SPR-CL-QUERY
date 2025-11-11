@@ -70,7 +70,7 @@ public interface PetRepository extends JpaRepository<Pet, Long> {
      * Replace 'FROM Pet' with the necessary query and add Param annotations. 'FROM Pet' is present to allow the app
      * to initially compile.
      */
-    @Query("FROM Pet")
+    @Query("SELECT SUM(age)/COUNT(age) FROM Pet")
     double lab3();
 
 }

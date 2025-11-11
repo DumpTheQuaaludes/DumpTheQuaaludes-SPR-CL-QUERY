@@ -1,0 +1,7 @@
+commit 0ce7fab1561eaa1ac45cf1f1389eecee9ad173cb
+Author: DumpTheQuaaludes <DumpTheQuaaludes@github.com>
+Date:   Tue Nov 11 03:21:18 2025 +0000
+
+    added and completed lab1 and lab2 methods
+
+ 9 files changed, 2 insertions(+), 2 deletions(-)
